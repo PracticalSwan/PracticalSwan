@@ -20,14 +20,15 @@ I build and evaluate machine-learning systems, computer-vision pipelines, full-s
 | Project | Work and status |
 | --- | --- |
 | **VARU-ER (Senior Project 1)** | **VARU-ER: Vacancy-Aware Replacement Unlearning with Elastic Replenishment for Distribution-Aware Retraining.** Research using student-grouped MathE assessment data, selective reserve replenishment, and fresh model retraining. The team repository is private; the learning interface is a Figma concept, not a deployed app. |
-| [**Thai Libation Brass Vessel 3D Reconstruction**](https://github.com/PracticalSwan/thai-libation-brass-vessel-3d-reconstruction) | Completed November 2026. Reconstructed a photographed brass vessel using Grounding DINO, SAM 2, ALIKED, LightGlue, COLMAP/pyCOLMAP, and Blender. The verified pipeline registered 372 views and produced scan-preserving GLB/PLY deliverables. |
+| [**Thai Libation Brass Vessel 3D Reconstruction**](https://github.com/PracticalSwan/thai-libation-brass-vessel-3d-reconstruction) | Completed course project. Reconstructed a Thai brass vessel from photographs with learned feature matching and multiview reconstruction. Delivered verified scan-preserving GLB and PLY exports. |
+| [**OCR Model: Local Document Intelligence**](https://github.com/PracticalSwan/OCR-Model) | Completed and archived. Built a local PaddleOCR and LayoutXLM pipeline for extracting structured fields from PDFs and images. The evaluation records where end-to-end OCR still needs human review. |
 | [**CodexPro Full**](https://github.com/PracticalSwan/codexpro) ([documentation](https://practicalswan.github.io/codexpro/)) | Maintained local MCP development bridge with guarded file operations, Git safety, code intelligence, durable workflows, and artifact support. Latest verified stable release: **0.34.0**. |
 
 ## Selected applications
 
 | Project | What it demonstrates |
 | --- | --- |
-| [**Groovehaus**](https://github.com/PracticalSwan/vinyl_record_store_frontend) ([backend](https://github.com/PracticalSwan/vinyl_record_store_backend)) | Full-stack vinyl store and recommendation system using React/Vite, Next.js, MongoDB/Mongoose, hybrid recommendations, and personalization. |
+| [**Groovehaus**](https://github.com/PracticalSwan/vinyl_record_store_frontend) ([backend](https://github.com/PracticalSwan/vinyl_record_store_backend)) | Completed course project. Built a full-stack vinyl storefront with explainable hybrid recommendations, item-based collaborative filtering, and cold-start fallbacks. The hosted classroom demo is retired; the source is retained. |
 | [**TDS Macro**](https://github.com/PracticalSwan/tds-macro) | Windows desktop macro for Roblox Tower Defense Simulator: a calibrated Golden Scout solo strategy, guarded UI/OCR checks, replay automation, and bounded recovery. Validated on a specific Windows and Roblox configuration. |
 | [**Rubik's Cube**](https://github.com/PracticalSwan/Rubiks-Cube) ([live demo](https://rubiks-cube-topaz.vercel.app/)) | Interactive Three.js/WebGL 3x3x3 cube with drag controls, layer manipulation, solver assistance, and responsive rendering. |
 
