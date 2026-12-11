@@ -15,22 +15,16 @@
 
 I build and evaluate machine-learning systems, computer-vision pipelines, full-stack applications, and local developer tools. I focus on measured results, reproducible workflows, explicit limits, and software that others can understand and maintain.
 
-## Recent research and engineering
-
-| Project | Work and status |
-| --- | --- |
-| **VARU-ER (Senior Project 1)** | **VARU-ER: Vacancy-Aware Replacement Unlearning with Elastic Replenishment for Distribution-Aware Retraining.** Research using student-grouped MathE assessment data, selective reserve replenishment, and fresh model retraining. The team repository is private; the learning interface is a Figma concept, not a deployed app. |
-| [**Thai Libation Brass Vessel 3D Reconstruction**](https://github.com/PracticalSwan/thai-libation-brass-vessel-3d-reconstruction) | Completed course project. Reconstructed a Thai brass vessel from photographs with learned feature matching and multiview reconstruction. Delivered verified scan-preserving GLB and PLY exports. |
-| [**OCR Model: Local Document Intelligence**](https://github.com/PracticalSwan/OCR-Model) | Completed and archived. Built a local PaddleOCR and LayoutXLM pipeline for extracting structured fields from PDFs and images. The evaluation records where end-to-end OCR still needs human review. |
-| [**CodexPro Full**](https://github.com/PracticalSwan/codexpro) ([documentation](https://practicalswan.github.io/codexpro/)) | Maintained local MCP development bridge with guarded file operations, Git safety, code intelligence, durable workflows, and artifact support. Latest verified stable release: **0.34.0**. |
-
-## Selected applications
+## Featured projects
 
 | Project | What it demonstrates |
 | --- | --- |
-| [**Groovehaus**](https://github.com/PracticalSwan/vinyl_record_store_frontend) ([backend](https://github.com/PracticalSwan/vinyl_record_store_backend)) | Completed course project. Built a full-stack vinyl storefront with explainable hybrid recommendations, item-based collaborative filtering, and cold-start fallbacks. The hosted classroom demo is retired; the source is retained. |
-| [**TDS Macro**](https://github.com/PracticalSwan/tds-macro) | Windows desktop macro for Roblox Tower Defense Simulator: a calibrated Golden Scout solo strategy, guarded UI/OCR checks, replay automation, and bounded recovery. Validated on a specific Windows and Roblox configuration. |
-| [**Rubik's Cube**](https://github.com/PracticalSwan/Rubiks-Cube) ([live demo](https://rubiks-cube-topaz.vercel.app/)) | Interactive Three.js/WebGL 3x3x3 cube with drag controls, layer manipulation, solver assistance, and responsive rendering. |
+| [**TDSMacro**](https://github.com/PracticalSwan/TDSMacro) | Windows GUI automation for Roblox Tower Defense Simulator, with OCR, guarded game-state checks, a calibrated Golden Scout strategy, and bounded recovery. |
+| [**CodexPro Full Tunnel**](https://github.com/PracticalSwan/codexpro) | TypeScript/MCP bridge for local development, with scoped workspace operations, Git safeguards, code intelligence, and durable workflows. |
+| [**OCR Model: Local Document Intelligence**](https://github.com/PracticalSwan/OCR-Model) | Completed and archived. PaddleOCR and LayoutXLM extract structured fields from PDFs and images locally. Published evaluation documents remaining OCR limitations. |
+| [**Thai Libation Brass Vessel 3D Reconstruction**](https://github.com/PracticalSwan/thai-libation-brass-vessel-3d-reconstruction) | Completed course project. Reconstructed a photographed brass vessel using learned feature matching and multiview geometry; delivered verified scan-preserving GLB and PLY exports. |
+| [**Groovehaus**](https://github.com/PracticalSwan/vinyl_record_store_frontend) ([backend](https://github.com/PracticalSwan/vinyl_record_store_backend)) | Completed course project. Built a full-stack vinyl storefront with explainable hybrid recommendations, item-based collaborative filtering, and cold-start fallbacks. The source remains available; the hosted demo is retired. |
+| [**Video Privacy Protection**](https://github.com/PracticalSwan/Video-Privacy-Protection) | Local video redaction using YOLO11n and YuNet detection, adaptive head-to-neck blur, and FFmpeg processing. |
 
 ## Current interests
 
@@ -40,10 +34,11 @@ Machine unlearning and data-distribution preservation; deep learning and compute
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python, TypeScript, JavaScript, SQL, Java |
-| **AI, data, and vision** | PyTorch, scikit-learn, OpenCV, NumPy, Pandas, Jupyter, Grounding DINO, SAM 2, ALIKED, LightGlue, COLMAP/pyCOLMAP |
-| **Applications and databases** | React, Next.js, Vite, Tailwind CSS, Node.js, Flask, Three.js, MongoDB, PostgreSQL, Supabase |
-| **Engineering tools** | Git/GitHub, Docker, pytest, Vitest, Playwright, Blender, Figma, MCP, CodeGraph, GitHub Actions |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **Machine learning and vision** | PyTorch, scikit-learn, NumPy, Pandas, OpenCV, PaddleOCR, LayoutXLM, YOLO11n, YuNet |
+| **3D and video** | Grounding DINO, SAM 2, ALIKED, LightGlue, COLMAP/pyCOLMAP, Blender, FFmpeg |
+| **Web and data** | React, Next.js, Vite, Tailwind CSS, Node.js, MongoDB/Mongoose |
+| **Developer tooling and testing** | MCP, Git/GitHub, GitHub Actions, pytest, Vitest, Playwright |
 
 ## Current semester coursework (2/2026)
 
@@ -52,7 +47,7 @@ Machine unlearning and data-distribution preservation; deep learning and compute
 - `CSX3008` - Operating Systems
 - `CSX4208` - Deep Learning
 - `CSX4211` - Data Engineering
-- **Senior Project 1** - VARU-ER research
+- **Senior Project 1**
 
 ## Completed coursework
 
